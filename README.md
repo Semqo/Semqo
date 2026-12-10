@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Samuel Montealegre 👋</h1>
 
 <p align="center">
-  <b>Systems Engineering student at Pontificia Universidad Javeriana · QA & Software Testing · Customer Service & Sales · English B2</b><br>
+  <b>Systems Engineering student at Pontificia Universidad Javeriana · QA & Software Testing · Customer Service & Sales · English C1</b><br>
   Bogotá, Colombia · Open to remote roles
 </p>
 
@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/samuel-montealegre-quintero"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:montealegresamuel777@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://debtless-app.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-DebtLess-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="DebtLess live demo"></a>
+  <a href="https://cert.efset.org/oJWzfi"><img src="https://img.shields.io/badge/English-C1%20(EF%20SET%2061%2F100)-6A1B9A?style=for-the-badge" alt="English C1, EF SET certificate"></a>
 </p>
 
 ---
@@ -20,7 +21,7 @@ I like software that works for real people: I test it, find what breaks and help
 - 🧪 Writing unit and end-to-end tests (JUnit 5, Mockito, Playwright) and running usability tests with real users
 - 📱 Building web and Android apps (Spring Boot, React, Kotlin, Firebase)
 - 🎓 7th semester, expected graduation in 2027
-- 💬 Spanish (native) · English B2
+- 💬 Spanish (native) · English C1 ([EF SET certificate](https://cert.efset.org/oJWzfi))
 
 ---
 
